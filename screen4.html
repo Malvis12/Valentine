@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Quiz for you</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Quiz for you 😍</h2>
+
+      <div id="question1" class="quiz-screen">
+        <div class="quiz-box">
+          <div class="quiz-question">
+            Who is the absolute 'Boss' in this relationship? 🥰
+          </div>
+          <div class="quiz-subtitle">Choose one</div>
+          <div
+            class="quiz-option"
+            onclick="
+              selectAnswer(this);
+              nextQuestion(1);
+            "
+          >
+            Obviously You
+          </div>
+          <div
+            class="quiz-option"
+            onclick="
+              selectAnswer(this);
+              nextQuestion(1);
+            "
+          >
+            Me
+          </div>
+          <div
+            class="quiz-option"
+            onclick="
+              selectAnswer(this);
+              nextQuestion(1);
+            "
+          >
+            My Love
+          </div>
+        </div>
+      </div>
+
+      <div id="question2" class="quiz-screen" style="display: none">
+        <div class="quiz-box">
+          <div class="quiz-question">
+            What's your favorite thing about me? 💕
+          </div>
+          <div class="quiz-subtitle">Choose one</div>
+          <div
+            class="quiz-option"
+            onclick="
+              selectAnswer(this);
+              nextQuestion(2);
+            "
+          >
+            Your smile
+          </div>
+          <div
+            class="quiz-option"
+            onclick="
+              selectAnswer(this);
+              nextQuestion(2);
+            "
+          >
+            Your heart
+          </div>
+          <div
+            class="quiz-option"
+            onclick="
+              selectAnswer(this);
+              nextQuestion(2);
+            "
+          >
+            Everything
+          </div>
+        </div>
+      </div>
+
+      <div id="question3" class="quiz-screen" style="display: none">
+        <div class="quiz-box">
+          <div class="quiz-question">
+            How many times a day do you think about me? 🥺
+          </div>
+          <div class="quiz-subtitle">Choose one</div>
+          <div
+            class="quiz-option"
+            onclick="
+              selectAnswer(this);
+              nextQuestion(3);
+            "
+          >
+            More than I can count
+          </div>
+          <div
+            class="quiz-option"
+            onclick="
+              selectAnswer(this);
+              nextQuestion(3);
+            "
+          >
+            Always on my mind
+          </div>
+          <div
+            class="quiz-option"
+            onclick="
+              selectAnswer(this);
+              nextQuestion(3);
+            "
+          >
+            Every single second ♥
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function nextQuestion(currentQuestion) {
+        setTimeout(() => {
+          if (currentQuestion === 3) {
+            window.location.href = "screen3.html";
+          } else {
+            document.getElementById(
+              "question" + currentQuestion,
+            ).style.display = "none";
+            document.getElementById(
+              "question" + (currentQuestion + 1),
+            ).style.display = "block";
+          }
+        }, 300);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Something for You</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Something for You</h2>
+      <div class="gift-grid">
+        <a href="screen4.html" onclick="createConfetti(12)">
+          <div class="gift-item">
+            <div class="gift-emoji">🎁</div>
+            <div class="gift-label">Gift 1</div>
+          </div>
+        </a>
+        <a href="screen5.html" onclick="createConfetti(12)">
+          <div class="gift-item">
+            <div class="gift-emoji">💝</div>
+            <div class="gift-label">Gift 2</div>
+          </div>
+        </a>
+        <a href="screen6.html" onclick="createConfetti(12)">
+          <div class="gift-item">
+            <div class="gift-emoji">🎀</div>
+            <div class="gift-label">Gift 3</div>
+          </div>
+        </a>
+      </div>
+      <p style="font-size: 12px; color: #7a6269">Click a gift to open</p>
+      <div class="button-group">
+        <a href="screen4.html"><button class="btn btn-red">Next</button></a>
+        <a href="screen2.html"><button class="btn">Back</button></a>
+      </div>
+    </div>
+  </body>
+</html>
